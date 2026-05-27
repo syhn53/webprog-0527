@@ -7,7 +7,7 @@ function Home() {
     <div style={{ padding: '20px 0' }}>
       <h2 style={{ fontSize: '24px', fontWeight: '700', marginBottom: '10px' }}>HOME</h2>
       <p style={{ color: '#666', fontSize: '14px', lineHeight: '1.6' }}>
-        환영합니다! PLASTICPRODUCT 스타일의 미니멀 쇼핑몰 메인 페이지입니다.
+        환영합니다! 쇼핑몰 메인 페이지입니다.
       </p>
     </div>
   )
@@ -16,9 +16,9 @@ function Home() {
 // 2. 상품 목록 화면 컴포넌트
 function Products() {
   const productList = [
-    { id: 3456, name: '💻 PREMIUM GAMING LAPTOP' },
-    { id: 100, name: '🐱 CAT-THEMED KEYCAP' },
-    { id: 200, name: '⌨️ MECHANICAL KEYBOARD' }
+    { id: 3456, name: 'PREMIUM GAMING LAPTOP' },
+    { id: 100, name: ' CAT-THEMED KEYCAP' },
+    { id: 200, name: 'MECHANICAL KEYBOARD' }
   ]
 
   return (
@@ -119,7 +119,7 @@ export default function App() {
         borderBottom: '1px solid #111' 
       }}>
         <div style={{ fontWeight: '900', fontSize: '20px', letterSpacing: '2px', cursor: 'pointer' }}>
-          PLASTICPRODUCT
+          shop
         </div>
         {/* 상단 미니 메뉴 링크들 */}
         <div style={{ display: 'flex', gap: '15px', fontSize: '12px', fontWeight: '600' }}>
